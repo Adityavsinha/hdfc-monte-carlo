@@ -1,10 +1,10 @@
 {
-  "last_updated": "30 Dec 2026 23:37 IST",
+  "last_updated": "31 Dec 2026 20:28 IST",
   "regime": "Bull",
   "bull_prob": 0.75,
   "bear_prob": 0.25,
   "drift_adjustment": 0.0001,
   "method": "Rolling-window",
-  "mean_bull": 44.83,
-  "mean_bear": -42.92
+  "mean_bull": 43.33,
+  "mean_bear": -40.28
 }
